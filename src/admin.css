@@ -118,5 +118,5 @@ body {
 
 .pass-wrap { position: relative; display: flex; }
 .pass-wrap input { flex: 1; padding-right: 2.4rem; }
-.pass-eye { position: absolute; right: 0.4rem; top: 50%; transform: translateY(-50%); background: none; border: 0; color: #111; cursor: pointer; padding: 0.25rem; display: flex; align-items: center; }
-.pass-eye:hover { color: #000; }
+.pass-eye { position: absolute; right: 0.4rem; top: 50%; transform: translateY(-50%); background: none; border: 0; color: #fff; cursor: pointer; padding: 0.25rem; display: flex; align-items: center; }
+.pass-eye:hover { color: #ccc; }
