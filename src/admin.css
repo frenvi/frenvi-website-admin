@@ -115,3 +115,7 @@ body {
 .admin-login .admin-sub { margin-bottom: 1.5rem; }
 .admin-login-form { width: 100%; max-width: 340px; background: #141414; border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.9rem; }
 .admin-login-err { color: #ff6b6b; font-size: 0.85rem; margin: 0; }
+
+.pass-wrap { position: relative; display: flex; }
+.pass-wrap input { flex: 1; padding-right: 2.4rem; }
+.pass-eye { position: absolute; right: 0.4rem; top: 50%; transform: translateY(-50%); background: none; border: 0; font-size: 1rem; cursor: pointer; padding: 0.25rem; }

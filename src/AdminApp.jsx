@@ -81,6 +81,7 @@ const AdminApp = () => {
   const [loginPass, setLoginPass] = useState("");
   const [loginErr, setLoginErr] = useState("");
   const [loggingIn, setLoggingIn] = useState(false);
+  const [showPass, setShowPass] = useState(false);
 
   const api = async (path, options = {}) => {
     const res = await fetch(`${API}${path}`, {
@@ -359,7 +360,12 @@ const AdminApp = () => {
           <p className="admin-sub">Sign in to manage content</p>
           <form className="admin-form admin-login-form" onSubmit={login}>
             <label>Username<input value={loginUser} onChange={(e) => setLoginUser(e.target.value)} autoComplete="username" required /></label>
-            <label>Password<input type="password" value={loginPass} onChange={(e) => setLoginPass(e.target.value)} autoComplete="current-password" required /></label>
+            <label>Password
+              <span className="pass-wrap">
+                <input type={showPass ? "text" : "password"} value={loginPass} onChange={(e) => setLoginPass(e.target.value)} autoComplete="current-password" required />
+                <button type="button" className="pass-eye" onClick={() => setShowPass((v) => !v)} aria-label="Toggle password visibility">{showPass ? "🙈" : "👁"}</button>
+              </span>
+            </label>
             {loginErr && <p className="admin-login-err">{loginErr}</p>}
             <button type="submit" className="admin-submit" disabled={loggingIn}>{loggingIn ? "Signing in..." : "Sign in"}</button>
           </form>
