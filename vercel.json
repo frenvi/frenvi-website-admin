@@ -1,0 +1,6 @@
+{
+  "env": {
+    "VITE_API_URL": "https://cms.frenvi.co/api",
+    "VITE_SITE_URL": "https://frenvi.co"
+  }
+}
